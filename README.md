@@ -1,4 +1,4 @@
-# About Saf Driving Buddy
+# About Safe Driving Buddy
 Safe Driving Buddy is a Python-based data analysis and visualization project that helps users explore traffic crash patterns in Iowa using Fatality Analysis Reporting System (FARS) data. The project combines crash datasets, analyzes trends, and creates interactive maps and visualizations that highlight high-risk locations, roadway conditions, weather factors, and other characteristics associated with fatal crashes. By visualizing crash data, the project supports greater awareness of traffic safety risks and encourages informed travel decisions.
 
 ## Iowa Crash Analysis 
